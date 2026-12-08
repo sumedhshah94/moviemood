@@ -2,7 +2,7 @@
 
 <img src="assets/moviemood_logo.png" alt="MovieMood logo" width="600">
 
-UC Berkeley W210 Capstone Project for MIDS. Movie recommendation MVP that infers a user's mood from their recent song playlist and recommends a set of movies to watch. Group members include Neta Tartakovsky, Josie Ruggieri, Sumedh Shah, Neil Prabhu, and Will Dudek.
+UC Berkeley W210 Capstone Project for MIDS. Movie recommendation MVP that infers a user's mood from their recent song playlist and recommends a set of movies to watch. Group members include Neta Tartakovsky, Josie Ruggieri, Sumedh Shah, Neil Prabhu, and Will Dudek. Idea and web app done by Neta, primary data science work done by Sumedh, model validation done by Will & Josie, and ML deployment done by Neil. 
 
 > Migrated from the UC Berkeley W210 capstone repo, which isn't public, so history starts here.
 
